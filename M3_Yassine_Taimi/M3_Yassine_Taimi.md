@@ -59,3 +59,30 @@ BF-15, BF-16, BF-17, BF-18, BF-19 · RG-05 (chevauchement), RG-06 (RDV ↔ consu
 - [ ] Contrôle d'accès via `AuthorizationService`, pas dans le `JPanel`.
 - [ ] Agenda filtré et rechargé depuis MySQL.
 - [ ] Preuve tracée dans `docs/02` et `docs/07`.
+
+---
+
+## 10. Sprint à venir et avancement pondéré (03/12/2026)
+
+Cette section applique la méthode du professeur : chaque tâche a un **poids**, un **taux d'achèvement** et une **contribution** = poids × taux. La somme des poids vaut 100 %.
+
+| Tâche vérifiable | Poids | Taux | Contribution |
+|---|---:|---:|---:|
+| Domaine agenda (RDV, créneau, états) | 20 % | 10 % | 2 |
+| Repository + SQL + index anti-conflit | 30 % | 0 % | 0 |
+| Service RDV + validation des conflits | 25 % | 0 % | 0 |
+| DTO + contrôleur + agenda Swing | 20 % | 0 % | 0 |
+| Tests de chevauchement | 5 % | 0 % | 0 |
+| **Total** | **100 %** | — | **2.00 / 100** |
+
+**Avancement réel du module : 2.0 %.**
+
+### Objectifs du sprint à venir
+
+Créer le domaine agenda, le repository SQL avec index (médecin, début, fin), le service anti-conflit, les DTO et l'écran agenda filtré. Cible 45 %.
+
+### Travail restant, dépendances et risques
+
+Tout le module reste à coder. Dépend de M2 pour les clés patient. Risque : course sur deux créneaux simultanés → transaction + contrainte.
+
+> Mise à jour du 3 décembre 2026. Les preuves (commits, tests, CI) restent dans `ETAT_AVANCEMENT.md` et dans le rapport d'intégration `docs/10_Rapport_integration.md`.

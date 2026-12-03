@@ -68,3 +68,30 @@ BF-32, BF-33, BF-34, BF-36 · BNF-03, BNF-05, BNF-07, BNF-08 · RG-12.
 - [ ] Installation sur poste vierge réussie avec README + scripts seuls.
 - [ ] Matrice `docs/07` et rapport `docs/06` à jour (18 tests puis nouveaux tests).
 - [ ] Aucun secret ni donnée réelle dans les livrables ; ZIP propre régénéré.
+
+---
+
+## 10. Sprint à venir et avancement pondéré (03/12/2026)
+
+Cette section applique la méthode du professeur : chaque tâche a un **poids**, un **taux d'achèvement** et une **contribution** = poids × taux. La somme des poids vaut 100 %.
+
+| Tâche vérifiable | Poids | Taux | Contribution |
+|---|---:|---:|---:|
+| Documentation et supports de coordination | 25 % | 60 % | 15 |
+| Domaine statistiques / charges | 20 % | 5 % | 1 |
+| Repository + requêtes agrégées | 25 % | 0 % | 0 |
+| Services + DTO | 20 % | 0 % | 0 |
+| Tableau de bord Swing | 10 % | 0 % | 0 |
+| **Total** | **100 %** | — | **16.00 / 100** |
+
+**Avancement réel du module : 16.0 %.**
+
+### Objectifs du sprint à venir
+
+Coder les indicateurs et charges depuis MySQL, construire le tableau de bord, consolider les supports et les tests croisés. Cible 45 %.
+
+### Travail restant, dépendances et risques
+
+Reste les agrégats et le dashboard. Dépend des données de M2 à M5. Risque : dashboard vide tant que les modules métier ne produisent pas de données.
+
+> Mise à jour du 3 décembre 2026. Les preuves (commits, tests, CI) restent dans `ETAT_AVANCEMENT.md` et dans le rapport d'intégration `docs/10_Rapport_integration.md`.

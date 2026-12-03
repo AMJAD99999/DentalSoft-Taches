@@ -151,7 +151,7 @@ $env:JAVA_HOME='C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.4\jbr'
 
 1. **Architecture (30 s)** — « 3 couches logiques : présentation, métier, données ; 2 tiers physiques : le poste et MySQL. Le SQL n'existe que dans le DAO. »
 2. **RG-02 (30 s)** — « Le médecin hérite de la secrétaire. C'est calculé dans le constructeur de `Session`, une seule fois, pas dupliqué dans les données. Je le prouve par un test. »
-3. **Preuve (40 s)** — « 29 tests verts via le wrapper Maven. Je montre `UserServiceTest` : doublon de login refusé, dernier admin non désactivable, et refus sans session. »
+3. **Preuve (40 s)** — « 46 tests verts via le wrapper Maven. Je montre `UserServiceTest` : doublon de login refusé, dernier admin non désactivable, et refus sans session. »
 4. **Sécurité (20 s)** — « Même message pour mauvais mot de passe et login inconnu ; PBKDF2 avec sel ; config locale ignorée par Git. »
 
 Résultat attendu : `Tests run: 29, Failures: 0, Errors: 0, Skipped: 0` — `BUILD SUCCESS`.
@@ -175,7 +175,7 @@ Résultat attendu : `Tests run: 29, Failures: 0, Errors: 0, Skipped: 0` — `BUI
 | RG-02 + droits centralisés | commit `4dcac9d` |
 | Comptes, tables SQL, `UserService`, 10 tests | commit `25dc80d` |
 | Écrans Swing + câblage | commit `2704028` |
-| Suite complète | 29 tests verts, `mvnw.cmd -B clean test` |
+| Suite complète | 46 tests verts, `mvnw.cmd -B clean test` |
 | Dossier de suivi détaillé | `docs/taches/M1_Amjad_Chraibi_Dossier_de_realisation.md` |
 | Fiche de rôle officielle | `docs/02_Repartition_des_roles.md` |
 | PDF à présenter | `docs/pdf/08_M1_Amjad_Guide_de_comprehension.pdf` |

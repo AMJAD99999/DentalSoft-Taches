@@ -62,3 +62,30 @@ BF-08, BF-09, BF-10, BF-11, BF-13 · RG-01 (dossier unique), RG-04 (archivage), 
 - [ ] Test de rechargement : patient retrouvé après nouvel appel du contexte.
 - [ ] Schema et seed réexécutables sur base vierge.
 - [ ] Relecture effective ( Ali / Amjad / Yassine) tracée dans `docs/02`.
+
+---
+
+## 10. Sprint à venir et avancement pondéré (03/12/2026)
+
+Cette section applique la méthode du professeur : chaque tâche a un **poids**, un **taux d'achèvement** et une **contribution** = poids × taux. La somme des poids vaut 100 %.
+
+| Tâche vérifiable | Poids | Taux | Contribution |
+|---|---:|---:|---:|
+| Domaine patient + dossier + antécédents | 20 % | 40 % | 8 |
+| Repositories + SQL (patient, dossier) | 25 % | 30 % | 7.5 |
+| Services + validation + transaction | 25 % | 25 % | 6.25 |
+| DTO + contrôleur + vues Swing | 25 % | 10 % | 2.5 |
+| Tests + documentation | 5 % | 20 % | 1 |
+| **Total** | **100 %** | — | **25.25 / 100** |
+
+**Avancement réel du module : 25.2 %.**
+
+### Objectifs du sprint à venir
+
+Porter les cas d'utilisation Patient du professeur : modèle complet, `PatientFormValidator`, inscription patient + dossier + antécédents en une transaction, DTO, contrôleur, vues Swing. Cible 65 %.
+
+### Travail restant, dépendances et risques
+
+Reste le cœur du module. Dépend de M1 (configuration) et du référentiel fourni. Risque : divergence entre le `Patient` simplifié actuel et le modèle du professeur.
+
+> Mise à jour du 3 décembre 2026. Les preuves (commits, tests, CI) restent dans `ETAT_AVANCEMENT.md` et dans le rapport d'intégration `docs/10_Rapport_integration.md`.

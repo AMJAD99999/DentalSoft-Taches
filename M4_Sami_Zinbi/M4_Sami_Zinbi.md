@@ -63,3 +63,30 @@ BF-12, BF-14, BF-20, BF-21, BF-22, BF-23, BF-24, BF-25, BF-26, BF-27 · RG-06, R
 - [ ] Test : secrétaire ne reçoit aucune note via le service (REC-03).
 - [ ] Test : ordonnance vide refusée ; certificat à dates inversées refusé.
 - [ ] Relecture tracée dans `docs/02`.
+
+---
+
+## 10. Sprint à venir et avancement pondéré (03/12/2026)
+
+Cette section applique la méthode du professeur : chaque tâche a un **poids**, un **taux d'achèvement** et une **contribution** = poids × taux. La somme des poids vaut 100 %.
+
+| Tâche vérifiable | Poids | Taux | Contribution |
+|---|---:|---:|---:|
+| Domaine consultation / acte / intervention | 20 % | 10 % | 2 |
+| Repositories + SQL (dossier, actes) | 30 % | 0 % | 0 |
+| Services + prix figés + autorisations | 25 % | 0 % | 0 |
+| DTO + contrôleur + vues cliniques | 20 % | 0 % | 0 |
+| Tests + documents | 5 % | 0 % | 0 |
+| **Total** | **100 %** | — | **2.00 / 100** |
+
+**Avancement réel du module : 2.0 %.**
+
+### Objectifs du sprint à venir
+
+Créer le domaine clinique, les repositories, le service avec prix figés et contrôle des rôles, les DTO et les vues. Cible 40 %.
+
+### Travail restant, dépendances et risques
+
+Tout le module reste à coder. Dépend de M2 (dossier) et M3 (RDV). Risque : tarif modifié après l'acte et droits des documents.
+
+> Mise à jour du 3 décembre 2026. Les preuves (commits, tests, CI) restent dans `ETAT_AVANCEMENT.md` et dans le rapport d'intégration `docs/10_Rapport_integration.md`.

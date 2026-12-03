@@ -2,7 +2,7 @@
 
 **Module :** Architecture Maven, connexion, rôles et comptes · **Équipe :** DentalSoft 4IIR — EMSI Rabat  
 **Source d'autorité :** dossier de spécification V2.0, chapitre 4 (M1), annexes A/B/C, backlog T01–T04, SB-01–SB-02.  
-**Branche de travail :** `feature/ac-auth-autorisation` · **État au 19/11/2026 :** P0 et P1 **complètement terminés** (métier/DAO + écrans Swing) — **29 tests verts**. Restent T23 / paramètres cabinet (S4).
+**Branche de travail :** `feature/ac-auth-autorisation` · **État au 03/12/2026 :** P0 et P1 **complètement terminés** (métier/DAO + écrans Swing) — **46 tests verts**. Restent T23 / paramètres cabinet (S4).
 
 ---
 
@@ -133,7 +133,7 @@ Le message attendu reste :
   git push -u origin feature/ac-auth-autorisation
   ```
 - [ ] Ouvrir la PR `feature/ac-auth-autorisation` → `main`, relecteur **Omar** ou **Meryem**.
-- [ ] Coller dans la PR : `Tests : .\mvnw.cmd -B test → 29/29 verts ; preuves : 4dcac9d, 25dc80d, 2704028 ; scénarios SC-01, SC-02, SC-03`.
+- [ ] Coller dans la PR : `Tests : .\mvnw.cmd -B test → 46/46 verts ; preuves : 4dcac9d, 25dc80d, 2704028, e9eccd1 ; scénarios SC-01, SC-02, SC-03`.
 - [ ] Ajouter les 5 collègues en **Write** dans *Settings → Collaborators*.
 - [ ] Protéger `main` : PR obligatoire + 1 approbation + CI verte.
 - [ ] Remplacer les pseudos d'exemple dans `.github/CODEOWNERS` par les vrais comptes GitHub.
@@ -169,7 +169,7 @@ Le message attendu reste :
 ## 11. Plan de soutenance — 2 minutes
 
 1. **Le choix d'architecture (30 s)** : « J'ai centralisé RG-02 dans `Session` plutôt que de la dupliquer dans les données fictives. Le médecin hérite de la secrétaire par calcul, une seule fois. »
-2. **La preuve (40 s)** : « 29 tests verts via le wrapper Maven, dont un test qui prouve qu'une secrétaire ne peut pas appeler une action clinique, qu'une session fermée lève une exception et que le dernier administrateur ne peut pas être désactivé. Commits `4dcac9d`, `25dc80d` et `2704028`. »
+2. **La preuve (40 s)** : « 46 tests verts via le wrapper Maven, dont un test qui prouve qu'une secrétaire ne peut pas appeler une action clinique, qu'une session fermée lève une exception et que le dernier administrateur ne peut pas être désactivé. Commits `4dcac9d`, `25dc80d`, `2704028` et `e9eccd1`. »
 3. **La sécurité (30 s)** : « Message d'erreur identique pour mauvais mot de passe et login inconnu ; mot de passe haché en PBKDF2 ; configuration locale ignorée par Git. »
 4. **Le travail d'équipe (20 s)** : « J'ai fourni le conteneur IoC et le service d'autorisation utilisés par Omar et Sami ; chaque PR passe par une revue et la CI. »
 

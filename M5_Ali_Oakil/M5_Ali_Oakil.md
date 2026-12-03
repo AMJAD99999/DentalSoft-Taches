@@ -61,3 +61,30 @@ BF-28, BF-29, BF-30, BF-31, BF-35 · RG-08, RG-09, RG-10, RG-12.
 - [ ] Troisième paiement refusé avec « Le montant dépasse le reste à payer. ».
 - [ ] Contrôle financier centralisé côté service, conforme à la décision PV-02.
 - [ ] Preuve tracée dans `docs/02` et `docs/07`.
+
+---
+
+## 10. Sprint à venir et avancement pondéré (03/12/2026)
+
+Cette section applique la méthode du professeur : chaque tâche a un **poids**, un **taux d'achèvement** et une **contribution** = poids × taux. La somme des poids vaut 100 %.
+
+| Tâche vérifiable | Poids | Taux | Contribution |
+|---|---:|---:|---:|
+| Domaine facture / paiement / caisse | 20 % | 10 % | 2 |
+| Repositories + SQL (facture, paiement) | 30 % | 0 % | 0 |
+| Services + calcul du reste + idempotence | 25 % | 0 % | 0 |
+| DTO + contrôleur + vue caisse | 20 % | 0 % | 0 |
+| Tests + impression | 5 % | 0 % | 0 |
+| **Total** | **100 %** | — | **2.00 / 100** |
+
+**Avancement réel du module : 2.0 %.**
+
+### Objectifs du sprint à venir
+
+Créer facture/paiement/caisse, calcul du reste et idempotence des paiements, DTO et vue caisse. Cible 40 %, sous réserve de PV-02.
+
+### Travail restant, dépendances et risques
+
+Tout le module reste à coder. Dépend de M4 (actes) et de l'arbitrage PV-02. Risque : arrondis `BigDecimal` et double paiement.
+
+> Mise à jour du 3 décembre 2026. Les preuves (commits, tests, CI) restent dans `ETAT_AVANCEMENT.md` et dans le rapport d'intégration `docs/10_Rapport_integration.md`.
