@@ -112,14 +112,12 @@ Dans `application.properties` :
 
 ```properties
 repository.mode=mysql      # ou memory
-dao.userDao=ma.dentalsoft.repository.mySql.UserRepoImpl
-dao.userDao.memory=ma.dentalsoft.repository.memoryDataBase.UserRepoImpl
 ```
 
-- **`memory`** : trois comptes fictifs en mémoire. Sert aux tests et à la soutenance **sans serveur MySQL**. C'est pour ça que la CI est toujours verte.
-- **`mysql`** : le vrai DAO JDBC, avec les tables du `schema.sql`. Le fichier `application-local.properties` contient les identifiants locaux et **ne doit jamais être commité** (il est ignoré par Git).
+- **`memory`** : trois comptes fictifs en m?moire. Sert aux tests et ? la soutenance **sans serveur MySQL**. C'est pour ?a que la CI est toujours verte.
+- **`mysql`** : le vrai DAO JDBC, avec les tables du `schema.sql`. Le fichier `application-local.properties` contient les identifiants locaux et **ne doit jamais ?tre commit?** (il est ignor? par Git).
 
-`ApplicationContext.createUserRepository(properties, mode)` fait le choix avec un `switch`. C'est le seul endroit qui sait quelle implémentation utiliser.
+`SpringConfiguration` fait le choix avec `@ConditionalOnProperty` : c'est le seul endroit qui sait quelle impl?mentation utiliser. `ApplicationContext` d?marre le conteneur Spring Boot, qui injecte ensuite les services et le contr?leur par constructeur.
 
 **Comptes de démonstration** (données fictives, BNF-02) :
 
